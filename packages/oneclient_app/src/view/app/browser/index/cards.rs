@@ -210,6 +210,8 @@ impl Component for PackageCard {
                                     .font_size(text_size(14.))
                                     .font_weight(FontWeight::SEMI_BOLD)
                                     .max_lines(1)
+                                    .text_overflow(TextOverflow::Ellipsis)
+                                    .width(Size::fill())
                                     .color(colors::fg_primary()),
                             )
                             .child(
